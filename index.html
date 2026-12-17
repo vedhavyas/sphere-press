@@ -83,6 +83,21 @@
   .sampler p { margin: 0; color: var(--muted); max-width: 60ch; }
   .sampler .buttons { justify-content: flex-end; }
 
+  .printables {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 30px;
+    margin: 26px 0 46px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 22px;
+    align-items: center;
+  }
+  .printables h2 { margin: 0 0 8px; font-size: 1.5rem; }
+  .printables p { margin: 0; color: var(--muted); max-width: 60ch; }
+  .printables .buttons { justify-content: flex-end; }
+
   section.catalogue { padding: 8px 0 18px; }
   section.catalogue h2 {
     font-size: 1.65rem;
@@ -148,8 +163,8 @@
   footer.site p { margin: 0 0 6px; }
 
   @media (max-width: 640px) {
-    .sampler { grid-template-columns: 1fr; }
-    .sampler .buttons { justify-content: flex-start; }
+    .sampler, .printables { grid-template-columns: 1fr; }
+    .sampler .buttons, .printables .buttons { justify-content: flex-start; }
     .hero { padding: 38px 0 26px; }
   }
 </style>
@@ -369,6 +384,19 @@
           <a class="link" href="https://www.amazon.com/dp/B0HPB91PVD" target="_blank" rel="noopener">View on Amazon &rarr;</a>
         </div>
       </article>
+    </div>
+  </section>
+
+  <section class="printables" id="printables">
+    <div>
+      <h2>Printable downloads</h2>
+      <p>Prefer to print at home? The same artwork is available as printable packs on Payhip: single books at $4.99, bundles from $7.99, and a free 5-page Christmas sampler. Print at 100% scale on US Letter paper and print as many copies as you like.</p>
+    </div>
+    <div class="buttons">
+      <a class="btn btn-ghost" href="https://payhip.com/b/p1iKz" target="_blank" rel="noopener">Free Christmas sampler</a>
+      <a class="btn btn-ghost" href="https://payhip.com/b/dBD4h" target="_blank" rel="noopener">Animal bundle $9.99</a>
+      <a class="btn btn-ghost" href="https://payhip.com/b/KdYsj" target="_blank" rel="noopener">Toddler bundle $9.99</a>
+      <a class="btn btn-primary" href="https://payhip.com/SpherePress" target="_blank" rel="noopener">Browse all on Payhip</a>
     </div>
   </section>
 
